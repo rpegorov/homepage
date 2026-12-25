@@ -37,6 +37,16 @@ const indie: MetaRow = { label: 'type', indie: true };
 
 export const WORKS: Work[] = [
   {
+    slug: 'lte-center',
+    key: 'lteCenter',
+    years: '2026',
+    paragraphs: ['p1', 'p2'],
+    meta: [platform, stack, { label: 'website', href: 'https://lte-center.ru/', field: 'websiteText' }],
+    thumbnail: image('lte_center.webp'),
+    shots: [{ src: image('lte_center.webp'), alt: 'alt' }],
+    group: 1,
+  },
+  {
     slug: 'atomMind',
     key: 'atomMind',
     years: '2024–',

@@ -146,6 +146,10 @@ const en = {
   works: {
     heading: 'Works',
     items: {
+      lteCenter: {
+        title: 'LTE.Center',
+        description: 'A website for a rotating mobile proxy rental service, with a content management dashboard.'
+      },
       atomMind: {
         title: 'AtomMind',
         description:
@@ -208,6 +212,15 @@ const en = {
   },
 
   workDetail: {
+    lteCenter: {
+      title: 'LTE.Center',
+      p1: 'I built the LTE.Center website and its admin panel. Visitors can compare plans and find proxies by city, connection type, or use case.',
+      p2: 'Editors assemble pages from reusable blocks and schedule publications in Payload CMS. The public site and admin panel run in the same Next.js application.',
+      platform: 'Web',
+      stack: 'Next.js, Payload CMS, TypeScript, PostgreSQL',
+      websiteText: 'lte-center.ru',
+      alt: 'LTE.Center homepage'
+    },
     atomMind: {
       title: 'AtomMind',
       p1: 'The AtomMind industrial digitalization platform offers optimal parameters and operating modes of equipment to reduce the proportion of finished products that do not meet established standards, as well as visualizes the production process and notifies users of parameter deviations.',
